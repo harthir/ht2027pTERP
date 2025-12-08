@@ -1,3 +1,4 @@
+
 const express = require("express");
 const app = express();
 const path = require("path");
@@ -18,6 +19,7 @@ require("dotenv").config({
 const databaseName = "CMSC335DB";
 const collectionName = "moviesCollection";
 const uri = process.env.MONGO_CONNECTION_STRING;
+
 const client = new MongoClient(uri, { serverApi: ServerApiVersion.v1 });
 
 app.get("/", async (req, res) => {
